@@ -16,9 +16,6 @@ Threads, Bluesky, LinkedIn, Facebook, Reddit, Pinterest, Snapchat, Twitch, the
 Meta and LinkedIn ad libraries, TikTok Shop, Amazon, Etsy, Product Hunt,
 Hacker News, Quora and 30+ more platforms.
 
-⭐ **Star this repo and claim 1,000 free ScrapeAtlas credits** in your
-[dashboard](https://scrapeatlas.com/dashboard/).
-
 ## Install
 
 ```bash
