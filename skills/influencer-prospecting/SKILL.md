@@ -29,8 +29,9 @@ pagination and credits.
 | Vet recent content | `tiktokProfileVideos`, `instagramUserReels`, `youtubeChannelVideos` (`includeExtras=true`) |
 | Contact and links | `linktreeProfile`, `linkbioProfile`, `linkmeProfile`, `komiProfile`, `pillarProfile` from the bio link |
 
-Instagram and X have no keyword search tool. Find their creators through
-hashtag results on other platforms, bio links or a list the user supplies.
+For Instagram and X, `instagramSearchPosts` and `twitterSearchPosts` (2 credits
+each, relevance order) find posts on the niche; collect their authors. Bio links
+and a list the user supplies also work.
 
 ## Workflow
 

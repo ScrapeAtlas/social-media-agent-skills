@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""Check every skills/*/SKILL.md for valid frontmatter (name matches folder, description <= 1024 chars) and a body."""
+"""Check every skills/*/SKILL.md for valid frontmatter (name matches folder, description <= 1024 chars), a body,
+and relative Markdown links that resolve to files in the repository."""
 from pathlib import Path
 import re
 import sys
@@ -25,6 +26,14 @@ for path in paths:
         errors.append(f"{rel}: description is longer than 1024 characters")
     if not body.strip():
         errors.append(f"{rel}: empty body")
+
+for path in sorted(root.glob("skills/**/*.md")):
+    rel = path.relative_to(root)
+    for target in re.findall(r"\]\(([^)#\s]+)(?:#[^)]*)?\)", path.read_text(encoding="utf-8")):
+        if re.match(r"[a-z]+:", target) or not re.search(r"(\.[a-z]+|/)$", target):
+            continue  # external URL or a template placeholder such as (url)
+        if not (path.parent / target).exists():
+            errors.append(f"{rel}: broken link {target}")
 
 if errors:
     print("Skill validation failed:\n" + "\n".join(f"- {e}" for e in errors))

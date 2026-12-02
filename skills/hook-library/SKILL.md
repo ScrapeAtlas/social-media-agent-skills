@@ -14,8 +14,8 @@ pagination and credits.
 ## Inputs
 
 - The niche (keywords or hashtags) and optionally creator handles to include.
-- Platforms: TikTok, YouTube Shorts and Instagram Reels (Reels by creator handle;
-  Instagram has no keyword search).
+- Platforms: TikTok, YouTube Shorts and Instagram Reels (Reels by creator
+  handle, or find them with `instagramSearchPosts`, 2 credits, relevance order).
 - Library size: 20 to 40 videos is a good default.
 - Cost: about 1 credit per search page plus 1 per transcript. 30 videos is
   roughly 35 to 40 credits. Confirm before starting.
